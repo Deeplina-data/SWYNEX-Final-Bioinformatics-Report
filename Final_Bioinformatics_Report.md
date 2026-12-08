@@ -122,6 +122,8 @@ The histogram was used to examine the distribution of gene expression values.
 
 Observation: The distribution showed right-skewness with a long tail, indicating that some expression values were considerably higher than others.
 
+![Gene Expression Histogram](SWYNEX_Histogram.png)
+
 **B. Boxplot**
 
 A boxplot was generated using the first ten numerical samples on a logarithmic scale.
@@ -130,6 +132,8 @@ Observation: The samples showed relatively similar medians but differences in in
 
 These outliers were retained during the exploratory analysis.
 
+![Gene Expression Boxplot](SWYNEX_Boxplot.png)
+
 **C. Bar Chart**
 
 A bar chart was generated to compare the mean expression values of the first ten samples.
@@ -137,6 +141,8 @@ A bar chart was generated to compare the mean expression values of the first ten
 Observation: GSM36780 showed the highest mean expression, while GSM36785 showed the lowest mean expression among the ten samples examined.
 
 These differences describe sample-level expression summaries and do not establish individual gene associations with metastasis.
+
+![Mean Expression Bar Chart](SWYNEX_BarChart.png)
 
 ## 7. Results and Discussion
 
